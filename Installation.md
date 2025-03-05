@@ -24,6 +24,7 @@ Method 1 : NETHERCAP Flasher
 ![Step 5](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_5.PNG)<br>
 6. Wait until the process completed <br>
 ![Step 6](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_6.PNG)<br>
+7. Your ESP8266 should lights up for 2 seconds. After that, you will find a WiFi access point named "NETHERCAP" <br>
 
 
 
