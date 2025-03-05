@@ -6,7 +6,7 @@ NETHERCAP can be installed or flashed using PC or Mobile Phones.
 
 ## On PC:
 
-Method 1: NETHERCAP Flasher  <br>
+[Method 1: NETHERCAP Flasher](#Method-1:-NETHERCAP-Flasher)  <br>
 Method 2: NETHERCAP Web Flasher  <br>
 Method 3: esptool.exe  <br>
 Method 4: NodeMCU Flasher  <br>
@@ -29,7 +29,7 @@ Method 4: NodeMCU Flasher  <br>
 # Method 2 : NETHERCAP Web Flasher
 1. Plug in your ESP8266, open Google Chrome, then go to https://esp-nethercap.aestudios.me/<br>
 ![Step 1](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_1.PNG)<br>
-2. Click "Connect"<br>
+2. Click "Connect" then choose your COM Port<br>
 ![Step 2](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_2.png)<br>
 3. Click "Install NETHERCAP"<br>
 ![Step 3](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_3.png)<br>
