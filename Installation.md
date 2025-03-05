@@ -8,7 +8,7 @@ NETHERCAP can be installed or flashed using PC or Mobile Phones.
 
 [Method 1: NETHERCAP Flasher](#method-1--nethercap-flasher)  <br>
 [Method 2: NETHERCAP Web Flasher](#method-2--nethercap-web-flasher)  <br>
-[Method 3: NodeMCU Flasher]  <br>
+[Method 3: NodeMCU Flasher](https://github.com/Cancro29/NETHERCAP/wiki/Installation#method-3--nodemcu-flasher)  <br>
 
 # Method 1 : NETHERCAP Flasher
 1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page, then put the files on the same directory<br>
