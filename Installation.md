@@ -2,7 +2,7 @@
 
 NETHERCAP can be installed or flashed using PC or Mobile Phones.
 
-## ESP8266
+# ESP8266
 
 ## On PC:
 
