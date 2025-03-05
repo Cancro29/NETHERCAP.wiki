@@ -16,6 +16,14 @@ Method 1 : NETHERCAP Flasher
 ![Step 1](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_1.PNG)<br>
 2. Plug in your ESP8266 USB then open NETHERCAP Flasher_GPT
 ![Step 2](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_2.PNG)<br>
+3. Select COM Port
+![Step 3](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_3.PNG)<br>
+4. Select Baud Rate. Choose 1 if you are unsure
+![Step 4](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_4.PNG)<br>
+5. Select binary file
+![Step 5](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_5.PNG)<br>
+6. Wait until the process completed
+![Step 6](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_6.PNG)<br>
 
 
 
