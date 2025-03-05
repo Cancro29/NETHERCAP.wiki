@@ -2,7 +2,7 @@ Welcome to the NETHERCAP wiki!
 This is the page guide you on how to configure and use NETHERCAP.
 
 - [Home](Home)
-- [Preparation](Getting Started)
+- [Preparation](Preparation)
 - [Installation](Installation)
 - [API Reference](API-Reference)
 - [FAQ](FAQ)
