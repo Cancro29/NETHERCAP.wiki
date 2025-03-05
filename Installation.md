@@ -7,7 +7,7 @@ NETHERCAP can be installed or flashed using PC or Mobile Phones.
 ## On PC:
 
 [Method 1: NETHERCAP Flasher](#method-1--nethercap-flasher)  <br>
-Method 2: NETHERCAP Web Flasher  <br>
+[Method 2: NETHERCAP Web Flasher](#method-2--nethercap-web-flasher)  <br>
 Method 3: esptool.exe  <br>
 Method 4: NodeMCU Flasher  <br>
 
