@@ -1,17 +1,17 @@
-INSTALLATION
+# INSTALLATION
 
 NETHERCAP can be installed or flashed using PC or Mobile Phones.
 
-ESP8266
+## ESP8266
 
-On PC:
+## On PC:
 
 Method 1: NETHERCAP Flasher  <br>
 Method 2: NETHERCAP Web Flasher  <br>
 Method 3: esptool.exe  <br>
 Method 4: NodeMCU Flasher  <br>
 
-Method 1 : NETHERCAP Flasher
+# Method 1 : NETHERCAP Flasher
 1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page, then put the files on the same directory<br>
 ![Step 1](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_1.PNG)<br>
 2. Plug in your ESP8266 USB then open NETHERCAP Flasher_GPT <br>
@@ -26,9 +26,22 @@ Method 1 : NETHERCAP Flasher
 ![Step 6](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_6.PNG)<br>
 7. Your ESP8266 should lights up for 2 seconds. After that, you will find a WiFi access point named "NETHERCAP" <br>
 
+# Method 2 : NETHERCAP Web Flasher
+1. Plug in your ESP8266, open Google Chrome, then go to https://esp-nethercap.aestudios.me/<br>
+![Step 1](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_1.PNG)<br>
+2. Click "Connect"<br>
+![Step 2](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_2.PNG)<br>
+3. Click "Install NETHERCAP"<br>
+![Step 3](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_3.PNG)<br>
+4. Click "Install"<br>
+![Step 4](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_4.PNG)<br>
+5. Wait until the process finished<br>
+![Step 5](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_5.PNG)<br>
+6. Flashing completed and ready to use<br>
+![Step 6](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m2_6.PNG)<br>
 
 
-On Mobile:
+## On Mobile:
 Method 1: ESP8266Loader  <br>
 
 BW16
