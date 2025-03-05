@@ -12,8 +12,8 @@ Method 3: esptool.exe  <br>
 Method 4: NodeMCU Flasher  <br>
 
 Method 1 : NETHERCAP Flasher
-1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page
-[Ins_m1_1.PNG](https://github.com/Cancro29/NETHERCAP/blob/main/images/Ins_m1_1.PNG)
+1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page<br>
+![Scheme](images/Ins_m1_1.PNG)<br>
 
 
 On Mobile:
