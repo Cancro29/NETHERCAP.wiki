@@ -13,7 +13,7 @@ Method 4: NodeMCU Flasher  <br>
 
 Method 1 : NETHERCAP Flasher
 1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page<br>
-![Scheme](images/Ins_m1_1.PNG)<br>
+![Alt text](images/Ins_m1_1.PNG)<br>
 
 
 On Mobile:
