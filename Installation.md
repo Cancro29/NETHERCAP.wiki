@@ -12,8 +12,11 @@ Method 3: esptool.exe  <br>
 Method 4: NodeMCU Flasher  <br>
 
 Method 1 : NETHERCAP Flasher
-1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page<br>
+1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page, then put the files on the same directory<br>
 ![Step 1](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_1.PNG)<br>
+2. Plug in your ESP8266 USB then open NETHERCAP Flasher_GPT
+![Step 2](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m1_2.PNG)<br>
+
 
 
 On Mobile:
