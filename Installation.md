@@ -12,7 +12,7 @@ NETHERCAP can be installed or flashed using PC or Mobile Phones.
 
 ## On Smartphone:
 
-[Method 1: ESP8266Loader App]()  <br>
+[Method 1: ESP8266Loader App](#on-mobile)  <br>
 
 # Method 1 : NETHERCAP Flasher
 1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page, then put the files on the same directory<br>
