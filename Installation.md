@@ -8,7 +8,7 @@ NETHERCAP can be installed or flashed using PC or Mobile Phones.
 
 [Method 1: NETHERCAP Flasher](#method-1--nethercap-flasher)  <br>
 [Method 2: NETHERCAP Web Flasher](#method-2--nethercap-web-flasher)  <br>
-Method 3: NodeMCU Flasher  <br>
+[Method 3: NodeMCU Flasher]  <br>
 
 # Method 1 : NETHERCAP Flasher
 1. Download NETHERCAP Flasher_GPT.exe, esptool.exe, and a firmware from release page, then put the files on the same directory<br>
@@ -41,15 +41,15 @@ Method 3: NodeMCU Flasher  <br>
 
 # Method 3 : NodeMCU Flasher
 1. Plug in your ESP8266, open Google Chrome, then download the file in https://github.com/nodemcu/nodemcu-flasher/blob/master/Win64/Release/ESP8266Flasher.exe<br>
-![Step 1](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_1.PNG)<br>
+![Step 1](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_1.png)<br>
 2. Go to "Config" tab, click the gear icon, then locate the binary file. Keep the offset to 0x00000<br>
-![Step 2](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_2.PNG)<br>
+![Step 2](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_2.png)<br>
 3. Go to "Config" tab, choose your COM Port, then click "Flash(F)"<br>
-![Step 3](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_3.PNG)<br>
+![Step 3](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_3.png)<br>
 4. Wait until the process completed"<br>
-![Step 4](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_4.PNG)<br>
+![Step 4](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_4.png)<br>
 5. The process is finished<br>
-![Step 5](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_5.PNG)<br>
+![Step 5](https://raw.githubusercontent.com/Cancro29/NETHERCAP/main/images/Ins_m3_5.png)<br>
 
 
 
