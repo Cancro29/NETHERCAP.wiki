@@ -4,5 +4,5 @@ This is the page guide you on how to configure and use NETHERCAP.
 - [Home](Home)
 - [Preparation](Preparation)
 - [Installation](Installation)
-- [API Reference](API-Reference)
+- [Features](Features)
 - [FAQ](FAQ)
