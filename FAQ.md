@@ -38,3 +38,10 @@ That means the binary file is NETHERCAP Version 2.7 for OLED using SSD1306 drive
 
 ### Q : How does the full version gets delivered? <br>
 ### A : After payment, wait for 1x24 hours or less. I will send the binary file on Telegram chat <br><br>
+
+### Q : I tried to deauth a target, but it does not work <br>
+### A : There are several factors : <br>
+1. The target is a Dual-Band router. ESP8266 only supports 2.4 Ghz, deauthing will only make the target switch to 5 Ghz<br>
+Solution : use NETHERCAP for BW16 <br>
+2. The target has some sort of deauth immunity <br>
+Solution : Try using Precise Deauth. <br><br>
